@@ -11,7 +11,7 @@
 -->
 
 <a href="https://www.orivonedge.com">
-  <img src="./assets/banner.svg" alt="Daniel Nicholas Dibal — Orivon Edge" width="100%" />
+  <img src="./assets/banner.svg" alt="Daniel Nicholas Dibal — Founder and Lead Architect, Orivon Edge" width="100%" />
 </a>
 
 # Daniel Nicholas Dibal
@@ -24,6 +24,8 @@
 Most of my work runs in northern Nigeria: a teaching hospital that has to absorb a public intake in an afternoon, a shop ledger that survives a dead connection, a visa desk filing for 70+ destinations, a tissue-culture nursery selling to farmers, a foundation reporting to donors. Different sectors, one constraint — it has to hold when the infrastructure underneath it does not.
 
 **Start here:** [KIUTH HR](https://hr.kiuth.edu.ng) · [Ndepụta](https://ndeputa.com) · [HydroSentry](https://github.com/sagegottrill/hydrosentry) · [Orivon Edge](https://www.orivonedge.com)
+
+<sub>[Numbers](#by-the-numbers) · [Proof](#proof) · [Open source](#open-source) · [Now](#now) · [How I work](#how-i-work)</sub>
 
 ---
 
