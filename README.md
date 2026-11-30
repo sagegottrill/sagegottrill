@@ -15,7 +15,7 @@
 <p align="center"><sub>BUILDING IN PUBLIC&nbsp;&nbsp;·&nbsp;&nbsp;MAIDUGURI, NIGERIA</sub></p>
 
 <a href="https://www.orivonedge.com">
-  <img src="./assets/thesis.svg" alt="Orivon Edge, Maiduguri — software that keeps working where the infrastructure does not" width="100%" />
+  <img src="./assets/constraints.svg" alt="Orivon Edge, Maiduguri — built for an intermittent network, unreliable power and no bank branch" width="100%" />
 </a>
 
 # Daniel Nicholas Dibal
