@@ -1,14 +1,18 @@
 <!--
   Daniel Nicholas Dibal — github.com/sagegottrill
-  Proof profile: intro → numbers → proof. No badge wall.
+  Built on the GitSkins "Founder" template (gitskins.com/templates/founder):
+  Header → The point of view → Products and proof → Momentum → Start a conversation.
 
   Sourcing rules for this file:
-  - Repository counts and domain availability: checked 30 Nov 2026.
-  - Operational figures (5,000+ applicants, 1,365 resources, 200+ beneficiaries,
-    70+ destinations): each project's own published figure, quoted not re-measured.
-  - Product names, clients and scope: from each project's live site or the owner's copy.
+  - Repository count (50) and contributions (4,308 in the last 12 months) measured
+    30 Nov 2026 from the GitHub API and GraphQL contributions calendar.
+  - Live domains: each linked in the table below answered HTTP 200 on 30 Nov 2026.
+  - Operational figures (5,000+ concurrent applicants, 200+ beneficiaries, 70+
+    destinations): each project's own published figure, quoted not re-measured.
   - Naming: the product is Ndepụta — U+1EE5 (ụ), not a plain "u".
 -->
+
+<p align="center"><sub>BUILDING IN PUBLIC&nbsp;&nbsp;·&nbsp;&nbsp;MAIDUGURI, NIGERIA</sub></p>
 
 <a href="https://www.orivonedge.com">
   <img src="./assets/banner.svg" alt="Daniel Nicholas Dibal — Founder and Lead Architect, Orivon Edge" width="100%" />
@@ -16,92 +20,42 @@
 
 # Daniel Nicholas Dibal
 
-**Founder & Lead Architect, [Orivon Edge](https://www.orivonedge.com)** · Maiduguri, Nigeria
-[danielnicholasdibal@gmail.com](mailto:danielnicholasdibal@gmail.com) · [LinkedIn](https://www.linkedin.com/in/danieldibal/)
+> Founder & Lead Architect, [Orivon Edge](https://www.orivonedge.com)
 
-### I build software that keeps working where the network, the power and the bank branch do not show up.
+## The point of view
 
-Most of my work runs in northern Nigeria: a teaching hospital that has to absorb a public intake in an afternoon, a shop ledger that survives a dead connection, a visa desk filing for 70+ destinations, a tissue-culture nursery selling to farmers, a foundation reporting to donors. Different sectors, one constraint — it has to hold when the infrastructure underneath it does not.
+> I build software that keeps working where the network, the power and the bank branch do not show up.
 
-**Start here:** [KIUTH HR](https://hr.kiuth.edu.ng) · [Ndepụta](https://ndeputa.com) · [HydroSentry](https://github.com/sagegottrill/hydrosentry) · [Orivon Edge](https://www.orivonedge.com)
+*Most of it runs in northern Nigeria: a teaching hospital absorbing a public intake in an afternoon, a shop ledger that survives a dead connection, a visa desk filing for 70+ destinations. Different sectors, one constraint.*
 
-<sub>[Numbers](#by-the-numbers) · [Proof](#proof) · [Open source](#open-source) · [Now](#now) · [How I work](#how-i-work)</sub>
+- 📍 Based in **Maiduguri, Nigeria**
+- 🏢 Founding **Orivon Edge** — venture studio, technology training and software delivery
+- 🌐 [orivonedge.com](https://www.orivonedge.com)
+- 📦 **50** public repositories · **4,308** contributions in the last year
 
----
+*Numbers, not adjectives. If a claim cannot be traced to a running system, it does not go on the page.*
 
-## By the numbers
+## Products and proof
 
 | | |
 |:--|:--|
-| **50** public repositories | **49** original builds, 1 fork |
-| **26** TypeScript-first repositories | the rest Python/Notebook, HTML, Dart, JS |
-| **10** live product domains | every domain linked in the proof tables below, all answering 200 on 30 Nov 2026 |
-| **5,000+** concurrent applicants | KIUTH recruitment intake, zero packet loss |
-| **1,365** catalogued resources | Dragon's Lair vault, 67 hand-vetted and packed |
+| **[KIUTH HR & Payroll](https://hr.kiuth.edu.ng)** | Recruitment, staff records, identity and payroll for a teaching hospital — load-managed for **5,000+ concurrent applicants** with zero packet loss.<br/><sub>React · Node.js · PostgreSQL · live</sub> |
+| **[Ndepụta](https://ndeputa.com)** | Stock, sales, invoicing, customer credit, suppliers and daily reports for shops whose connection is unreliable — web and Android.<br/><sub>TypeScript · offline-first · live</sub> |
+| **[VisaPaper](https://visapaper.com)** | Visa filing from Nigeria for **70+ destinations**: officer-checked documents against each mission's current requirements, live submission tracking, WhatsApp support.<br/><sub>Web · Android · payments · live</sub> |
+| **[My Conference Companion](https://myconferencecompanion.com.ng)** | Delegate app for NSE Conference 2026: per-delegate schedule, speaker line-up, venue map, role-coded sign-in.<br/><sub>TanStack Start · Supabase · live</sub> |
+| **[HydroSentry](https://github.com/sagegottrill/hydrosentry)** | Offline-first early warning for flood and water across the Lake Chad Basin.<br/><sub>TinyML · LoRaWAN · React · open source</sub> |
+| **[SAV Women Foundation](https://thesavwomen.com.ng)** | Foundation site plus programme monitoring tracking impact across **200+ beneficiaries** — built for donor reporting, not just a homepage.<br/><sub>Web · KoboToolbox · Power BI · live</sub> |
+| **[Orivon Edge](https://www.orivonedge.com)** | The studio's own site: technology training, incubation and software delivery.<br/><sub>React · TypeScript · live</sub> |
 
-Repository counts and domain availability were checked on 30 Nov 2026. The operational figures — 5,000+ concurrent applicants, 1,365 catalogued resources, 200+ beneficiaries, 70+ destinations — are each project's own published figure, quoted here rather than re-measured.
+## Momentum
 
----
+| **50** repositories | **6** live domains | **4,308** contributions |
+|:--:|:--:|:--:|
 
-## Proof
+<sub>Every domain above answered 200 on 30 Nov 2026. Repository and contribution counts measured the same day. Operational figures are each project's own published number, quoted rather than re-measured.</sub>
 
-### Client systems
+## Start a conversation
 
-| System | What shipped | Stack | Where |
-|:--|:--|:--|:--|
-| **KIUTH HR & Payroll**<br/><sub>Kashim Ibrahim University Teaching Hospital</sub> | Recruitment and HR for a teaching hospital: public applicant flow, shortlisting, staff records, identity and access control — load-managed for **5,000+ concurrent applicants with zero packet loss** | React · Node.js · PostgreSQL | [live](https://hr.kiuth.edu.ng) |
-| **Ndepụta**<br/><sub>Sprovesti Limited, Lagos</sub> | Stock, sales, invoicing, customer credit (debtors), suppliers and daily reports in one app, web and Android — built for shops whose connection is unreliable | Web · Android · Offline-first | [live](https://ndeputa.com) |
-| **My Conference Companion**<br/><sub>NSE Conference 2026</sub> | Delegate app: per-delegate schedule, speaker line-up, venue map with live directions, role-coded sign-in and networking | TanStack Start · Supabase · Maps | [live](https://myconferencecompanion.com.ng) · [code](https://github.com/sagegottrill/nse_26_mobile) |
-| **VisaPaper** | Visa filing from Nigeria for **70+ destinations**: officer-checked documents against each mission's current requirements, live submission tracking, WhatsApp support, insurance and logistics | Web · Mobile · Payments | [live](https://visapaper.com) |
-| **The O' Apartments** | Short-stay apartment bookings in Ilaro: rates, guest area, amenity pages, gallery, FAQ, local search groundwork | Web · Bookings · SEO | [live](https://oapartment.com) · [code](https://github.com/sagegottrill/oaparment) |
-| **SAV Women**<br/><sub>The Sav Women Foundation</sub> | Foundation site plus programme monitoring that tracks impact across **200+ beneficiaries** — built for donor reporting, not just a homepage | Web · KoboToolbox · Power BI | [live](https://thesavwomen.com.ng) · [code](https://github.com/sagegottrill/thesavwomen) |
+[Website](https://www.orivonedge.com) · [LinkedIn](https://www.linkedin.com/in/danieldibal/) · [Email](mailto:danielnicholasdibal@gmail.com) · [GitHub](https://github.com/sagegottrill)
 
-### Products
-
-| Product | What it is | Stack | Where |
-|:--|:--|:--|:--|
-| **Swetbox** | Reserve a box from a home kitchen in Kano and collect it when the kitchen says it is ready | Web · Bookings | [live](https://swetbox.com.ng) |
-| **Nasholi** | Virus-indexed tissue-culture plantlets — banana, aloe vera, strawberry — for Nigerian growers, explained for a farmer buying it for the first time | Web · Content | [live](https://nasholi.com) · [code](https://github.com/sagegottrill/nasholi) |
-| **Impairment Studio**<br/><sub>Tiarella Africa</sub> | Standalone IFRS 9 impairment workspace, deployed and versioned apart from the company's marketing site | Web app · Finance | [live](https://tiarella-ifrs9.vercel.app) |
-| **Dragon's Lair** | Curated vault of vetted repositories, tools and UI kits: **1,365** catalogued, **67** hand-vetted and packed, with a local console and a scout that keeps it fed | React · Node.js · Automation | [live](https://dragons-lair-beta.vercel.app) |
-| **Orivon Edge** | The studio's own site: technology training, incubation and software delivery | React · TypeScript | [live](https://www.orivonedge.com) · [code](https://github.com/sagegottrill/orivon_edge) |
-
-### Architecture and infrastructure
-
-| Work | Scope |
-|:--|:--|
-| **DIMA Africa** | WhatsApp super-app architecture: wallet, escrow, Meta Cloud API — [dima.africa](https://dima.africa) |
-| **Summit Mobile** *(Summit Bank)* | Frontend and integration architecture for the consumer banking app: onboarding, real-time wealth tracking, transfers, institutional session handling |
-| **Connecta** *(She Leads Africa)* | Core architecture, database design, integrations and security for an enterprise LMS and mentorship platform — held stability through a high-traffic public launch |
-
-### Open source
-
-| Repository | What it is | Stack |
-|:--|:--|:--|
-| **[HydroSentry](https://github.com/sagegottrill/hydrosentry)** | Decentralized, offline-first Green GIS early warning for the Lake Chad Basin | TinyML · LoRaWAN · React |
-| **[Sahel Admin](https://github.com/sagegottrill/sahel-admin-module)** | Open-source B2G architecture for high-load cryptographic ingestion and RBAC clearance | TypeScript |
-| **[OpenMed Lite](https://github.com/sagegottrill/open-med-lite)** | Offline-first module in the same Sahel stack | TypeScript |
-
----
-
-## Now
-
-- **Orivon Edge** — the studio. [orivonedge.com](https://www.orivonedge.com)
-- **Ndepụta** — retail ledger for Nigerian shops, web and Android, offline-first.
-- **HydroSentry** — flood and water early warning across the Lake Chad Basin on TinyML and LoRaWAN.
-- **Kariya Voice** — a real-time AI phone operator that lets rural users on a 2G feature phone intercept fraud and deepfake scams: no internet, no app, no digital literacy required.
-
----
-
-## How I work
-
-- **Offline-first, not offline-as-fallback.** If the connection dropping breaks the shop, the month or the intake, the design is wrong.
-- **Load is a design input.** Concurrency gets tested before launch, not after the first collapse.
-- **Numbers, not adjectives.** If a claim cannot be traced to a running system, it does not go on the page.
-- **Ship, then keep it up.** Domains here answer years after the invoice.
-
----
-
-<p align="center">
-  <sub>Maiduguri, Nigeria · <a href="mailto:danielnicholasdibal@gmail.com">danielnicholasdibal@gmail.com</a> · <a href="https://www.orivonedge.com">orivonedge.com</a></sub>
-</p>
+<sub>Founder profile on the [GitSkins Founder](https://www.gitskins.com/templates/founder) template.</sub>
