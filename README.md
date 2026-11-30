@@ -27,11 +27,11 @@ Most of my work runs in northern Nigeria: a teaching hospital's recruitment port
 |:--|:--|
 | **50** public repositories | **49** original builds, 1 fork |
 | **26** TypeScript-first repositories | the rest Python/Notebook, HTML, Dart, JS |
-| **10** production domains live | client and own products, checked 30 Nov 2026 |
+| **10** live product domains | every domain linked in the proof tables below, all answering 200 on 30 Nov 2026 |
 | **5,000+** concurrent applicants | KIUTH recruitment intake, zero packet loss |
 | **1,365** catalogued resources | Dragon's Lair vault, 67 hand-vetted and packed |
 
-Every figure above is read from a live system or from GitHub on 30 Nov 2026. None of them are estimates.
+Repository counts and domain availability were checked on 30 Nov 2026. The operational figures — 5,000+ concurrent applicants, 1,365 catalogued resources, 200+ beneficiaries, 70+ destinations — are each project's own published figure, quoted here rather than re-measured.
 
 ---
 
