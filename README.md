@@ -1,202 +1,90 @@
 <!--
-  DANIEL NICHOLAS DIBAL — GitHub Profile
-  https://github.com/sagegottrill
+  Daniel Nicholas Dibal — github.com/sagegottrill
+  Proof profile: intro → numbers → proof. No badge wall.
+  Every number here was read from GitHub or from a live system on 30 Nov 2026.
+  Naming: the product is Ndepụta — U+1EE5 (ụ), not a plain "u".
 -->
 
-<a href="https://www.orivonedge.dev">
-  <img src="./assets/banner.svg" alt="Daniel Nicholas Dibal — Lead Systems Architect" width="100%" />
+<a href="https://www.orivonedge.com">
+  <img src="./assets/banner.svg" alt="Daniel Nicholas Dibal — Orivon Edge" width="100%" />
 </a>
 
-<br/>
+# Daniel Nicholas Dibal
 
-<div align="center">
+**Founder & Lead Architect, [Orivon Edge](https://www.orivonedge.com)** · Maiduguri, Nigeria
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E85D5D&center=true&vCenter=true&width=680&lines=%F0%9F%9A%80+Shipping+fintech+%26+SaaS+for+Africa;%F0%9F%94%A5+5%2C000%2B+concurrent+users+on+civic+systems;%F0%9F%92%BB+Fractional+CTO+%7C+Venture+Builder;%E2%9A%A1+DIMA+%C2%B7+Caustify+%C2%B7+Sahel+%C2%B7+Summit)](https://github.com/sagegottrill)
+[Email](mailto:danielnicholasdibal@gmail.com) · [LinkedIn](https://www.linkedin.com/in/danieldibal/) · [Orivon Edge](https://www.orivonedge.com)
 
-<br/>
+I build software that keeps working where the network, the power and the bank branch do not show up.
 
-<a href="mailto:danielnicholasdibal@gmail.com"><img src="https://img.shields.io/badge/📧_Email-danielnicholasdibal%40gmail.com-e85d5d?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://www.linkedin.com/in/danieldibal/"><img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://www.orivonedge.tech/"><img src="https://img.shields.io/badge/🌐_Portfolio-Orivon_Edge-ffffff?style=for-the-badge&labelColor=0d1117" /></a>
-<a href="https://github.com/sagegottrill"><img src="https://img.shields.io/badge/⭐_GitHub-sagegottrill-181717?style=for-the-badge&labelColor=0d1117" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sagegottrill&label=PROFILE+VIEWS&color=e85d5d&style=for-the-badge" alt="profile views" />
-
-</div>
+Most of my work runs in northern Nigeria: a teaching hospital's recruitment portal that takes a public intake in one afternoon, a shop ledger that survives a dead connection, a visa desk handling 70+ destinations, a tissue-culture nursery selling to farmers, a foundation reporting to donors. Different sectors, same constraint — it has to hold when the infrastructure underneath it does not.
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Eyes.png" alt="Eyes" width="28" height="28" /> About me
+## By the numbers
 
-> I don't just write code — I **architect systems that don't break** when Africa shows up at scale.
+| | |
+|:--|:--|
+| **50** public repositories | **49** original builds, 1 fork |
+| **26** TypeScript-first repositories | the rest Python/Notebook, HTML, Dart, JS |
+| **10** production domains live | client and own products, checked 30 Nov 2026 |
+| **5,000+** concurrent applicants | KIUTH recruitment intake, zero packet loss |
+| **1,365** catalogued resources | Dragon's Lair vault, 67 hand-vetted and packed |
 
-Founder & Lead Architect @ **[Orivon Edge](https://www.orivonedge.dev)** · based in **Maiduguri, Nigeria**.
+Every figure above is read from a live system or from GitHub on 30 Nov 2026. None of them are estimates.
 
-I engineer high-performance, secure digital infrastructure across:
+---
 
-| Domain | What I ship |
-|:---|:---|
-| 💳 **Fintech** | Wallets, escrow, banking integrations, conversational commerce |
-| 🏢 **Multi-tenant SaaS** | RBAC, billing-ready backends, fleet/ops platforms |
-| 🏛️ **B2G / Civic** | High-concurrency public portals that survive traffic spikes |
+## Proof
 
-```diff
-+ Available for: Fractional CTO · Architecture audits · Enterprise MVP builds
-# Contact: danielnicholasdibal@gmail.com
-```
+### Client systems
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+| System | What shipped | Stack | Live |
+|:--|:--|:--|:--|
+| **KIUTH HR & Payroll**<br/>*Kashim Ibrahim University Teaching Hospital* | Recruitment and HR for a teaching hospital: public applicant flow, shortlisting, staff records, identity and access control — load-managed for **5,000+ concurrent applicants with zero packet loss** | React · Node.js · PostgreSQL | [hr.kiuth.edu.ng](https://hr.kiuth.edu.ng) |
+| **Ndepụta**<br/>*Sprovesti Limited, Lagos* | Stock, sales, invoicing, customer credit (debtors), suppliers and daily reports in one app, web and Android — built for shops whose connection is unreliable | Web · Android · Offline-first | [ndeputa.com](https://ndeputa.com) |
+| **My Conference Companion**<br/>*NSE Conference 2026* | Delegate app: per-delegate schedule, speaker line-up, venue map with live directions, role-coded sign-in and networking | TanStack Start · Supabase · Maps | [myconferencecompanion.com.ng](https://myconferencecompanion.com.ng) |
+| **VisaPaper** | Visa filing from Nigeria for **70+ destinations**: officer-checked documents against each mission's current requirements, live submission tracking, WhatsApp support, insurance and logistics | Web · Mobile · Payments | [visapaper.com](https://visapaper.com) |
+| **The O' Apartments** | Short-stay apartment bookings in Ilaro: rates, guest area, amenity pages, gallery, FAQ, local search groundwork | Web · Bookings · SEO | [oapartment.com](https://oapartment.com) |
+| **SAV Women**<br/>*The Sav Women Foundation* | Foundation site plus programme monitoring that tracks impact across **200+ beneficiaries** — built for donor reporting, not just a homepage | Web · KoboToolbox · Power BI | [thesavwomen.com.ng](https://thesavwomen.com.ng) |
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="PC" width="28" height="28" /> Tech arsenal
+### Products and platforms
+
+| Product | What it is | Stack | Live |
+|:--|:--|:--|:--|
+| **Swetbox** | Reserve a box from a home kitchen in Kano and collect it when the kitchen says it is ready | Web · Bookings | [swetbox.com.ng](https://swetbox.com.ng) |
+| **Nasholi** | Virus-indexed tissue-culture plantlets — banana, aloe vera, strawberry — for Nigerian growers, explained for a farmer buying it for the first time | Web · Content | [nasholi.com](https://nasholi.com) |
+| **Impairment Studio**<br/>*Tiarella Africa* | Standalone IFRS 9 impairment workspace, deployed and versioned apart from the company's marketing site | Web app · Finance | [tiarella-ifrs9.vercel.app](https://tiarella-ifrs9.vercel.app) |
+| **Dragon's Lair** | Curated vault of vetted repositories, tools and UI kits: **1,365** catalogued, **67** hand-vetted and packed, with a local console and a scout that keeps it fed | React · Node.js · Automation | [dragons-lair-beta.vercel.app](https://dragons-lair-beta.vercel.app) |
+
+### Architecture and infrastructure
+
+| Work | Scope |
+|:--|:--|
+| **DIMA Africa** | WhatsApp super-app architecture: wallet, escrow, Meta Cloud API |
+| **Summit Mobile** *(Summit Bank)* | Frontend and integration architecture for the consumer banking app: onboarding, real-time wealth tracking, transfers, institutional session handling |
+| **Connecta** *(She Leads Africa)* | Core architecture, database design, integrations and security for an enterprise LMS and mentorship platform — held stability through a high-traffic public launch |
+| **HydroSentry / OpenMed Lite / Sahel Admin** | Open-source offline-first stack for the Lake Chad Basin: TinyML, LoRaWAN, Green GIS early warning, and B2G ingestion with RBAC clearance |
+
+---
+
+## What I am building now
+
+- **Orivon Edge** — the studio. [orivonedge.com](https://www.orivonedge.com)
+- **Ndepụta** — retail ledger for Nigerian shops, web and Android, offline-first.
+- **HydroSentry** — offline-first flood and water early warning across the Lake Chad Basin, on TinyML and LoRaWAN.
+
+---
+
+## How I work
+
+- **Offline-first, not offline-as-fallback.** If the connection dropping breaks the shop, the month or the intake, the design is wrong.
+- **Load is a design input.** Concurrency gets tested before launch, not after the first collapse.
+- **Numbers, not adjectives.** If a claim cannot be traced to a running system, it does not go on the page.
+- **Ship, then keep it up.** Domains here answer years after the invoice.
+
+---
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,fastapi,react,nextjs,flutter,postgres,supabase,docker,aws,vercel,git,figma&perline=8" alt="skills" />
-  </a>
+  <sub>Maiduguri, Nigeria · <a href="mailto:danielnicholasdibal@gmail.com">danielnicholasdibal@gmail.com</a> · <a href="https://www.orivonedge.com">orivonedge.com</a></sub>
 </p>
-
-<p align="center">
-  <b>Multi-tenant SaaS</b> · <b>Headless commerce</b> · <b>WhatsApp Meta API</b> · <b>HA systems</b> · <b>RBAC</b> · <b>Cryptography</b> · <b>Offline-first</b>
-</p>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Fire.png" alt="Fire" width="28" height="28" /> Impact metrics
-
-<div align="center">
-
-| ⚡ Concurrent load | 🏦 Fintech builds | 🚀 Products shipped | 🌍 Focus |
-|:---:|:---:|:---:|:---:|
-| **5,000+** | **DIMA · Summit · ARIE** | **20+ platforms** | **Africa → World** |
-
-</div>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="28" height="28" /> Featured systems
-
-<details open>
-<summary><b>💳 Fintech & Conversational Commerce</b></summary>
-<br/>
-
-| Project | Role | Stack / Impact |
-|:---|:---|:---|
-| **[DIMA Africa](https://dima.africa/)** | Architecture lead | WhatsApp super-app · wallet · escrow · Meta Cloud API |
-| **[Summit Mobile](https://github.com/Summit-Bank-Limited/summit-mobile)** | Lead frontend / integration | Onboarding · wealth · transfers |
-| **ARIE** | Systems architect | Banking intelligence · secure financial data flows |
-
-</details>
-
-<details open>
-<summary><b>🏢 Multi-tenant SaaS & Marketplaces</b></summary>
-<br/>
-
-| Project | Role | Stack / Impact |
-|:---|:---|:---|
-| **[Caustify](https://github.com/sagegottrill/Caustify)** | Full-stack architect | FastAPI + Next.js · fleet · RBAC · bookings · revenue |
-| **[CraftSync](https://github.com/maxteebabs/craftsync)** | Backend schema | Multi-vendor availability · tiered pricing · webhooks |
-| **[MaryQueenTrade](https://github.com/sagegottrill/maryqueentrade_website)** | Platform engineer | Headless e-com · variants · VAT · conversion speed |
-
-</details>
-
-<details open>
-<summary><b>🤖 AI · EdTech · Civic / B2G</b></summary>
-<br/>
-
-| Project | Role | Stack / Impact |
-|:---|:---|:---|
-| **Deckly · North · Deep Reveal** | Product lab | Pitch analysis · learning paths · idea validation |
-| **Connecta / BICTDA / School of Health** | Infra + portals | Enterprise LMS & academy platforms |
-| **[Sahel Admin](https://github.com/sagegottrill/sahel-admin-module)** | Lead architect | KIUTH recruitment · **5,000+ concurrent** applicants |
-| **[Democrasee](https://democrasee.vercel.app)** | Platform engineer | Crisis reporting · rapid data ingestion |
-| **UMTH Molecular Lab** | Compliance deploy | REDCap · HIPAA/NDPR · 99.9% uptime |
-
-</details>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals%20and%20Nature/Snake.png" alt="Snake" width="28" height="28" /> Contribution snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sagegottrill/sagegottrill/output/github-contribution-grid-snake-dark.svg" alt="github contribution snake" width="100%" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/sagegottrill/sagegottrill/output/github-contribution-grid-snake.svg" alt="github contribution snake light" width="100%" />
-
-</div>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Trophy.png" alt="Trophy" width="28" height="28" /> GitHub trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sagegottrill&theme=radical&no-frame=true&no-bg=false&column=7&margin-w=8&margin-h=8" alt="trophies" />
-
-</div>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="Chart" width="28" height="28" /> Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sagegottrill&bg_color=0d1117&color=e85d5d&line=e85d5d&point=ffffff&area=true&hide_border=true" alt="activity graph" width="100%" />
-
-</div>
-
-<details>
-<summary><b>📊 Classic stats (click to expand)</b></summary>
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats-git-masterrstoknaros-projects.vercel.app/api?username=sagegottrill&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=E85D5D&icon_color=E85D5D&text_color=C9D1D9" height="165" alt="stats" />
-<img src="https://streak-stats.demolab.com/?user=sagegottrill&theme=radical&hide_border=true&background=0D1117&ring=E85D5D&fire=E85D5D&currStreakLabel=E85D5D" height="165" alt="streak" />
-
-<br/>
-
-<img src="https://github-readme-stats-git-masterrstoknaros-projects.vercel.app/api/top-langs/?username=sagegottrill&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=E85D5D&text_color=C9D1D9" alt="langs" />
-
-</div>
-</details>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="28" height="28" /> Let's build something dangerous
-
-<div align="center">
-
-### I turn chaotic requirements into **deployed, revenue-ready platforms**.
-
-| 🏗️ | 💳 | 🚀 |
-|:---:|:---:|:---:|
-| **Fractional CTO** | **Fintech & SaaS** | **Enterprise MVPs** |
-| Audits · roadmaps · teams | Wallet → production | Schema → ship |
-
-<br/>
-
-<a href="mailto:danielnicholasdibal@gmail.com">
-  <img src="https://img.shields.io/badge/%F0%9F%92%A5_BOOK_A_CALL_/_ARCHITECTURE_SESSION-E85D5D?style=for-the-badge&labelColor=0d1117" alt="Book a call" />
-</a>
-
-<br/><br/>
-
-```text
-╔══════════════════════════════════════════════════════╗
-║  Built with intention · Shipped for Africa           ║
-║  Scaled for the world · Orivon Edge                  ║
-╚══════════════════════════════════════════════════════╝
-```
-
-</div>
-
-<!--
-  Self-hosted banner = always loads.
-  Snake = generated daily from Actions (output branch).
-  Stats/trophies = optional third-party (folded under details if flaky).
--->
